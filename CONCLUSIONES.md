@@ -121,3 +121,16 @@ El diseño es modular y escalable. Añadir nuevas validaciones de autenticación
 3. **Activar `cleanup-user.feature`** cuando la API exponga un endpoint de eliminación: el stub ya está listo en `setup/cleanup-user.feature`, solo hay que implementar el step `Given path` y quitar el tag `@ignore`.
 4. **Ampliar el Scenario Outline**: si se requiere mayor cobertura negativa, añadir filas a la tabla `Examples` (ej: contraseña vacía, contraseña con caracteres especiales) sin modificar la lógica del escenario.
 5. **Migración futura a ambiente controlado**: un backend local o mock permitiría simular status codes diferenciados (201, 409, 401) eliminando la dependencia en el body para distinguir éxito de error.
+
+## Anexos
+
+![alt text](./img/image.png)
+
+### features/setup/create-user.feature
+![alt text](./img/image-1.png)
+
+### features/auth/auth-negative.feature
+![alt text](./img/image-2.png)
+
+### features/auth/auth-lifecycle.feature
+![alt text](./img/image-3.png)
